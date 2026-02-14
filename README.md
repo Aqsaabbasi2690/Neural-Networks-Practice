@@ -110,7 +110,7 @@ Built an industry-level fully connected neural network using TensorFlow/Keras wi
 
 ## 👩‍💻 Author
 
-[Your Name]
+Aqsa Abbasi
 
 This project represents my complete understanding of neural network fundamentals and applied deep learning.
 
